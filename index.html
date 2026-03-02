@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Happy Birthday Nilu 🎉</title>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>🎂 Happy Birthday Nilu 🎂</h1>
+
+    <p id="message">You are the most amazing person in my life 💖 Jo roi bhi hai.</p>
+
+    <button onclick="showWish()">Click for Surprise 🎁</button>
+
+  </div>
+
+</body>
+<style>
+    body {
+
+  margin: 0;
+
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+
+  text-align: center;
+
+}
+
+.container {
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+  animation: fadeIn 2s ease-in-out;
+
+}
+
+h1 {
+
+  color: #ff4081;
+
+}
+
+button {
+
+  margin-top: 20px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  background: #ff4081;
+
+  color: white;
+
+  border-radius: 25px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+}
+
+button:hover {
+
+  background: #e91e63;
+
+}
+
+@keyframes fadeIn {
+
+  from { opacity: 0; transform: scale(0.8); }
+
+  to { opacity: 1; transform: scale(1); }
+
+}
+</style>
+<script>function showWish() {
+
+  document.getElementById("message").innerHTML =
+
+    "May your day be filled with happiness, love & success! 💕🎊";
+
+  alert("Stay blessed & keep smiling always 😊");
+
+}</script>
+
+</html>
